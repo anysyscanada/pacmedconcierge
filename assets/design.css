@@ -20,14 +20,13 @@ main .hero{display:grid;max-width:none;grid-template-columns:49% 51%;padding:0;g
 #heroTagline{color:#e0c390;font-size:12px;line-height:1.6;font-weight:700;margin-bottom:22px}
 #heroTagline:before{background:currentColor;height:1px;width:38px}
 #heroTitle,.section-head h2,.why-item h3,.service-body h3,.step-body h3{font-family:var(--display);font-weight:400;text-wrap:balance}
-#heroTitle{font-size:clamp(38px,3.75vw,66px);letter-spacing:-.035em;line-height:1.08;color:#fffcf4;margin-bottom:24px}
-html:not(:lang(en)) #heroTitle{font-size:clamp(32px,3vw,54px);letter-spacing:.02em;line-height:1.45;line-break:strict}
+#heroTitle{letter-spacing:-.035em;color:#fffcf4;margin-bottom:24px}
+html:not(:lang(en)) #heroTitle{letter-spacing:.02em;line-height:1.45;line-break:strict}
 #heroText{color:#dde6e9;font-size:17px;line-height:1.75;margin-bottom:32px}
 .btn{border-radius:2px;box-shadow:none;font-weight:700}
 #heroBtn{display:inline-flex;align-items:center;gap:28px;background:#e3c798;color:var(--navy-dark);padding:14px 24px;width:auto}
 #heroBtn:after{content:"→";font:22px Georgia}
 #heroBtn:hover{background:#f2dfbd}
-main .section-head h2{font-size:clamp(30px,3vw,48px);line-height:1.25}
 .section-head .rule{background:var(--gold);height:1px;width:68px}
 .why-item{border:0;border-top:1px solid var(--line);padding:24px 0;border-radius:0}
 .why-item h3,.service-body h3,.step-body h3{font-size:24px;line-height:1.35}
@@ -38,12 +37,11 @@ main .section-head h2{font-size:clamp(30px,3vw,48px);line-height:1.25}
  main .hero{grid-template-columns:100%}
  .hero .hero-media{order:0;height:clamp(208px,51vw,390px)}
  .hero .hero-inner{padding:38px 6vw 46px}
- #heroTitle{font-size:clamp(32px,6.2vw,46px)}
  #heroText{font-size:16px;margin-bottom:24px}
  #heroTagline{flex-direction:row;align-items:center;font-size:11px;margin-bottom:16px}
  .brand-name{font-size:clamp(15px,4.7vw,20px)}
 }
-html:lang(en) #heroTitle,#whatsNewHeading{font:400 clamp(28px,2.7vw,40px)/1.3 var(--display)}
+main #heroTitle,main h2[id]{font:400 clamp(28px,2.7vw,40px)/1.3 var(--display)}
 .whats-new-head .rule{height:1px;background:var(--gold)}
 @media(min-width:860px) and (max-width:1160px){
  html[lang] .header-inner{gap:6px;padding-inline:14px}
@@ -53,7 +51,7 @@ html:lang(en) #heroTitle,#whatsNewHeading{font:400 clamp(28px,2.7vw,40px)/1.3 va
  .brand{gap:6px}
 }
 @media(max-width:440px){.header-inner{gap:4px;padding-inline:14px}.brand{gap:7px}.brand img{width:38px}}
-html:lang(ja) #heroTitle{white-space:pre-line;font-size:clamp(24px,min(7.2vw,3vw + 14px),48px)}
+html:lang(ja) #heroTitle{white-space:pre-line;}
 @media(max-width:600px){
  #chatBubble{padding:12px;min-height:48px;width:48px;justify-content:center;right:14px;border:1px solid #dfc492}
  #chatBubbleLabel{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
