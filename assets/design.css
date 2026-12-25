@@ -20,7 +20,7 @@ main .hero{display:grid;max-width:none;grid-template-columns:49% 51%;padding:0;g
 #heroTagline{color:#e0c390;font-size:12px;line-height:1.6;font-weight:700;margin-bottom:22px}
 #heroTagline:before{background:currentColor;height:1px;width:38px}
 #heroTitle,.section-head h2,.why-item h3,.service-body h3,.step-body h3{font-family:var(--display);font-weight:400;text-wrap:balance}
-#heroTitle{font-size:clamp(42px,4.3vw,76px);letter-spacing:-.035em;line-height:1.08;color:#fffcf4;margin-bottom:24px}
+#heroTitle{font-size:clamp(38px,3.75vw,66px);letter-spacing:-.035em;line-height:1.08;color:#fffcf4;margin-bottom:24px}
 html:not(:lang(en)) #heroTitle{font-size:clamp(32px,3vw,54px);letter-spacing:.02em;line-height:1.45;line-break:strict}
 #heroText{color:#dde6e9;font-size:17px;line-height:1.75;margin-bottom:32px}
 .btn{border-radius:2px;box-shadow:none;font-weight:700}
@@ -38,7 +38,7 @@ main .section-head h2{font-size:clamp(30px,3vw,48px);line-height:1.25}
  main .hero{grid-template-columns:100%}
  .hero .hero-media{order:0;height:clamp(208px,51vw,390px)}
  .hero .hero-inner{padding:38px 6vw 46px}
- #heroTitle{font-size:clamp(36px,7vw,52px)}
+ #heroTitle{font-size:clamp(32px,6.2vw,46px)}
  #heroText{font-size:16px;margin-bottom:24px}
  #heroTagline{flex-direction:row;align-items:center;font-size:11px;margin-bottom:16px}
  .brand-name{font-size:clamp(15px,4.7vw,20px)}
