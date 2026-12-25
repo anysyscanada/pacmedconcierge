@@ -67,3 +67,5 @@ html:lang(ja) #heroTitle{white-space:pre-line;}
  .cookie-text{grid-column:1/-1;margin:0}
  .cookie-bar button{width:100%;margin:0}
 }
+
+main #whatsNewHeading{font-size:clamp(25.2px,2.43vw,36px)}
