@@ -58,3 +58,14 @@ html:lang(ja) #heroTitle{white-space:pre-line;font-size:clamp(24px,min(7.2vw,3vw
  #chatBubble{padding:12px;min-height:48px;width:48px;justify-content:center;right:14px;border:1px solid #dfc492}
  #chatBubbleLabel{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 }
+.cookie-bar{background:var(--navy-dark);border-top:1px solid #b99964;box-shadow:none}
+.cookie-bar-inner{padding-block:8px;gap:6px 12px}
+.cookie-text{font-size:14px;line-height:1.45}
+.cookie-text a{color:#efd5a7}
+.cookie-bar button{border:1px solid #d9bb87;background:transparent;color:#fff;border-radius:2px;font-size:14px;font-weight:700;padding:7px 16px;min-height:44px}
+.cookie-bar button:is(:hover,:focus-visible){background:#e3c798;color:var(--navy-dark)}
+@media(max-width:640px){
+ .cookie-bar-inner{display:grid;grid-template-columns:1fr 1fr;padding:10px 16px max(10px,env(safe-area-inset-bottom))}
+ .cookie-text{grid-column:1/-1;margin:0}
+ .cookie-bar button{width:100%;margin:0}
+}
