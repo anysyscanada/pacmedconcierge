@@ -81,6 +81,13 @@ html:lang(ja) #heroTitle{white-space:pre-line;line-height:1.25}
   .header-inner .main-nav{order:2;margin-left:auto}
   .header-inner .lang-select-header{order:3;margin-left:18px}
 }
+@media(min-width:601px) and (max-width:1099px){
+  html,body{overflow-x:hidden}
+  .hero{display:block!important;max-width:none!important;margin:0!important;padding:0!important}
+  .hero-media{height:420px!important;border-radius:0!important}
+  .hero-inner{padding:0 20px 8px!important}
+  .hero-card{margin:-64px auto 0!important;max-width:680px!important;padding:36px 32px!important}
+}
 .cookie-bar{background:var(--navy-dark);border-top:1px solid #b99964;box-shadow:none}
 .cookie-bar-inner{padding-block:8px;gap:6px 12px}
 .cookie-text{font-size:14px;line-height:1.45}
