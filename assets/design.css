@@ -78,4 +78,18 @@ html:lang(ja) #heroTitle{white-space:pre-line;}
  .cookie-bar button{width:100%;margin:0}
 }
 
+/* Header alignment: center the desktop navigation and keep the language
+   switcher at the upper right. At intermediate widths the compact menu
+   remains on the right while the language switcher stays on the same row. */
+@media(min-width:1100px){
+ .header-inner{position:relative;}
+ .main-nav{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;}
+ .lang-select-header{order:initial;width:auto;margin-left:auto;}
+}
+@media(min-width:768px) and (max-width:1099px){
+ .header-inner{flex-wrap:nowrap;}
+ .lang-select-header{order:initial;width:auto;margin-left:auto;}
+ .lang-select-header .lang-btn{flex:none;min-height:38px;padding:7px 10px;font-size:13px;}
+}
+
 main #whatsNewHeading{font-size:clamp(22.4px,2.16vw,32px)}
