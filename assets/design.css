@@ -40,7 +40,9 @@ html:not(:lang(en)) #heroTitle{letter-spacing:.02em;line-height:1.45;line-break:
 #heroBtn:hover{background:#f2dfbd}
 .section-head .rule{background:var(--gold);height:1px;width:68px}
 .why-item{border:0;border-top:1px solid var(--line);padding:24px 0;border-radius:0}
-.why-item h3,.service-body h3,.step-body h3{font-size:24px;line-height:1.35}
+.why-item h3,.service-body h3{font-size:24px;line-height:1.35}
+.step-body h3{font-size:20px;line-height:1.35;font-family:inherit;font-weight:700}
+@media(max-width:767px){.step-body h3{font-size:18px}}
 .why-num{background:none;color:#886633;font:italic 22px Georgia}
 .why-num:before{content:"0"}
 .service-card{border:none}
