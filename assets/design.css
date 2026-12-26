@@ -41,6 +41,16 @@ html:not(:lang(en)) #heroTitle{letter-spacing:.02em;line-height:1.45;line-break:
  #heroTagline{flex-direction:row;align-items:center;font-size:11px;margin-bottom:16px}
  .brand-name{font-size:clamp(15px,4.7vw,20px)}
 }
+/* Keep the compact header and hero in the same responsive mode. Between
+   tablet and desktop widths the navigation is still compact, so the hero
+   must remain a clean vertical stack instead of mixing desktop columns with
+   the compact header. */
+@media(min-width:901px) and (max-width:1099px){
+ main .hero{grid-template-columns:100%;}
+ .hero .hero-media{order:0;height:clamp(360px,48vw,500px);}
+ .hero .hero-inner{order:1;padding:48px 7vw 56px;}
+ .hero .hero-card{max-width:760px;}
+}
 main #heroTitle,main h2[id]{font:400 clamp(28px,2.7vw,40px)/1.3 var(--display)}
 .whats-new-head .rule{height:1px;background:var(--gold)}
 @media(min-width:860px) and (max-width:1160px){
