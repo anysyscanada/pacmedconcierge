@@ -780,11 +780,11 @@
         <span class="brand-sub" id="brandSub">カナダと日本の架け橋</span>
       </span>
     </a>
-    <details class="lang-select lang-select-header"><summary><span class="lang-glyph" aria-hidden="true">Aあ</span> 日本語</summary><div class="lang-options">
-      <a class="lang-btn" href="../index.html"><span aria-hidden="true">🇨🇦</span> English</a>
-      <a class="lang-btn active" href="../ja/index.html" aria-current="page"><span aria-hidden="true">🇯🇵</span> 日本語</a>
-      <a class="lang-btn" href="../zh/index.html"><span aria-hidden="true">🇨🇳</span> 简体中文</a>
-    </div></details>
+    <div class="lang-select lang-select-header" role="group" aria-label="Language">
+      <a class="lang-btn" href="../index.html">English</a>
+      <a class="lang-btn active" href="../ja/index.html" aria-current="page">日本語</a>
+      <a class="lang-btn" href="../zh/index.html">简体中文</a>
+    </div>
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="メニューを開く">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
     </button>
@@ -795,11 +795,11 @@
       <a href="#about" id="navAbout">会社概要</a>
       <a href="#faq" id="navFaq">FAQ</a>
       <a href="#contact" id="navContact">お問い合わせ</a>
-      <details class="lang-select lang-select-menu"><summary><span class="lang-glyph" aria-hidden="true">Aあ</span> 日本語</summary><div class="lang-options">
-        <a class="lang-btn" href="../index.html"><span aria-hidden="true">🇨🇦</span> English</a>
-        <a class="lang-btn active" href="../ja/index.html" aria-current="page"><span aria-hidden="true">🇯🇵</span> 日本語</a>
-        <a class="lang-btn" href="../zh/index.html"><span aria-hidden="true">🇨🇳</span> 简体中文</a>
-      </div></details>
+      <div class="lang-select lang-select-menu" role="group" aria-label="Language">
+        <a class="lang-btn" href="../index.html">English</a>
+        <a class="lang-btn active" href="../ja/index.html" aria-current="page">日本語</a>
+        <a class="lang-btn" href="../zh/index.html">简体中文</a>
+      </div>
     </nav>
   </div>
 </header>
@@ -823,8 +823,8 @@
     <div class="wrap hero-inner">
       <div class="hero-card">
         <p class="hero-tagline" id="heroTagline">カナダと日本の架け橋</p>
-        <h1 id="heroTitle">バンクーバーから、日本の医療への橋渡し</h1>
-        <p id="heroText">Pacific Medical Conciergeは、カナダと日本の医療をつなぐ窓口として、健康診断や医療サービスの調整をお手伝いしています。診療や医学的な判断は、日本の医療専門家が行います。</p>
+        <h1 id="heroTitle">バンクーバーから、<br>日本の医療への橋渡し</h1>
+        <p id="heroText">Pacific Medical Conciergeは、カナダにお住まいの方が日本で健康診断や医療サービスを受けられるよう、お手伝いをしています。私たちは医療機関ではなく、コーディネーターです。実際の診療や医学的な判断は、日本の医療専門家が行います。</p>
         <a class="btn" href="#contact" id="heroBtn">お問い合わせ</a>
       </div>
     </div>
@@ -991,7 +991,7 @@
           <h2 id="aboutHeading">私たちについて</h2>
           <p id="aboutP1"><strong>Pacific Medical Conciergeは、カナダにお住まいの方々に日本の健康診断と医療を受けていただきたいという思いから、少人数のメンバーによって設立されました。</strong></p>
           <p id="aboutP2">日本側パートナーには、海外から医療目的で来日する方々をコーディネートしてきた経験があり、ガンマナイフなどの高度な治療技術に関わる仕事を通じて、日本各地の病院や専門医との長年の関係を築いてきました。私たちはお客様をそのネットワークにつなぎ、選択肢の検討から医療機関の審査、手配、フォローアップまで、各ステップをコーディネートします。</p>
-          <p id="aboutP3">私たちは医療面のコーディネートを担当します。診療や医学的な判断は、日本の医療専門家が行います。</p>
+          <p id="aboutP3">私たちはコーディネーターであり、医療機関ではありません。医学的な判断はすべて、日本の資格を持った医療専門家が行います。</p>
         </div>
       </div>
       <div class="profile-card">
@@ -1426,8 +1426,8 @@
       ja: {
         brandSub: "カナダと日本の架け橋",
         heroTagline: "カナダと日本の架け橋",
-        heroTitle: "バンクーバーから、日本の医療への橋渡し",
-        heroText: "Pacific Medical Conciergeは、カナダと日本の医療をつなぐ窓口として、健康診断や医療サービスの調整をお手伝いしています。診療や医学的な判断は、日本の医療専門家が行います。",
+        heroTitle: "バンクーバーから、\n日本の医療への橋渡し",
+        heroText: "Pacific Medical Conciergeは、カナダにお住まいの方が日本で健康診断や医療サービスを受けられるよう、お手伝いをしています。私たちは医療機関ではなく、コーディネーターです。実際の診療や医学的な判断は、日本の医療専門家が行います。",
         heroBtn: "お問い合わせ",
         whatsNewHeading: "お知らせ",
         newsBannerLabel: "お知らせ",
@@ -1457,7 +1457,7 @@
         svc3Title: "書類・言語サポート",
         svc3Text: "コーディネートの一環として、医療文書の日英・英日翻訳や、検査結果の分かりやすい要約をお手伝いします。医療翻訳・校正の専門的な経験を活かしてサポートします。",
         svc4Title: "高度な治療オプション",
-        svc4Text: "PET検査、定位放射線治療などの高度な治療は、日本の一部の医療機関で提供されています。その治療を行う医療機関への橋渡しをしています。症例ごとに医療機関が審査し、治療を提供できるかどうかを確認します。連携する医療機関は順次拡大中です。",
+        svc4Text: "PET検査、定位放射線治療などの高度な治療は、日本の一部の医療機関で提供されています。その治療を行う医療機関への橋渡しをしています。症例ごとに医療機関が審査し、治療を提供できるかどうかを確認します。",
         screeningHeading: "人間ドック当日の流れ",
         screeningIntro: "人間ドックは日本の総合的な予防健康診断です。幅広い検査で全身の健康状態を確認し、病気の早期発見を目指し、通常1〜2日で受けられます。一般的なコースに含まれるものは次のとおりです。",
         screeningItem1: "身体測定と血圧",
@@ -1487,8 +1487,8 @@
         step7Text: "医療機関が結果と今後の方針をご説明します。帰国後のフォローアップについては、カナダ全土の医師ネットワークから医師をご紹介できます。",
         stepsNote: "通訳、書類の取り扱い、フォローアップなどの具体的な手配は、お客様のケースごとに医療機関と確認します。",
         aboutHeading: "私たちについて",
-        aboutP2: "日本側パートナーには、海外から医療目的で来日する方々をコーディネートしてきた経験があります。私たちは医療に関する選択肢の検討、医療機関による審査、通訳・翻訳、フォローアップをコーディネートします。",
-        aboutP3: "私たちは医療面のコーディネートを担当し、必要に応じて提携企業と連携して渡航に関するご案内や調整を行います。診療や医学的な判断は、日本の医療専門家が行います。連携する医療機関は順次拡大中です。",
+        aboutP2: "日本側パートナーには、海外から医療目的で来日する方々をコーディネートしてきた経験があり、ガンマナイフなどの高度な治療技術に関わる仕事を通じて、日本各地の病院や専門医との長年の関係を築いてきました。私たちはお客様をそのネットワークにつなぎ、選択肢の検討から医療機関の審査、手配、フォローアップまで、各ステップをコーディネートします。",
+        aboutP3: "私たちはコーディネーターであり、医療機関ではありません。医学的な判断はすべて、日本の資格を持った医療専門家が行います。",
         profileHeading: "創業者からのメッセージ",
         profileName: "山本崇",
         profileTitle: "Pacific Medical Concierge 創業者・代表",
@@ -1552,7 +1552,7 @@
         brandSub: "连接加拿大与日本的桥梁",
         heroTagline: "连接加拿大与日本的桥梁",
         heroTitle: "日本的医疗服务，由温哥华为您协调",
-        heroText: "Pacific Medical Concierge 是连接加拿大与日本医疗服务的窗口，帮助居住在加拿大的人士在日本安排健康体检和医疗服务。实际诊疗和医学判断由日本的医疗专业人员负责。",
+        heroText: "Pacific Medical Concierge（太平洋医疗礼宾服务）帮助加拿大居民在日本接受健康筛查和医疗服务。我们是协调方，而非医疗机构：我们会引导您完成整个流程，实际的诊疗和医学判断由日本的医疗专业人员负责。",
         heroBtn: "联系我们",
         whatsNewHeading: "最新消息",
         newsBannerLabel: "最新消息",
