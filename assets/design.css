@@ -19,8 +19,9 @@ html:lang(zh){--display:Georgia,"Songti SC","SimSun",serif}
 .lang-select a.lang-btn,.lang-select a.lang-btn.active{border-radius:0;background:none;color:var(--navy);font-weight:400}
 .lang-select a.lang-btn:is([aria-current],:hover){text-decoration:underline;text-decoration-color:#a37e48;text-underline-offset:6px}
 .news-banner{background:#efece4;color:var(--navy)}
-.whats-new-list #news0Text{cursor:pointer;color:var(--teal-dark);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
-.whats-new-list #news0Text:hover{color:var(--navy);text-decoration-color:var(--navy)}
+.whats-new-list #news0Text{cursor:pointer}
+.news0-link{color:var(--teal-dark);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.news0-link:hover{color:var(--navy);text-decoration-color:var(--navy)}
 .news-banner-text{font-style:normal}
 main .hero{display:grid;max-width:none;grid-template-columns:49% 51%;padding:0;gap:0;background:var(--navy-dark)}
 .hero .hero-media{order:2;position:relative;min-height:0;height:auto;border-radius:0}

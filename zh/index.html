@@ -2702,4 +2702,4 @@
 </script>
 
 
-<script>document.addEventListener('click',e=>{if(e.target.id==='news0Text')document.getElementById('screening-day')?.scrollIntoView({behavior:'smooth'});});</script></body></html>
+<script>document.addEventListener('DOMContentLoaded',()=>{const s=document.getElementById('news0Text');if(s&&!s.querySelector('a'))s.innerHTML=s.textContent.replace('精密体检当天的内容','<a class="news0-link" href="#screening-day">精密体检当天的内容</a>');});document.addEventListener('click',e=>{if(e.target.closest('#news0Text'))document.getElementById('screening-day')?.scrollIntoView({behavior:'smooth'});});</script></body></html>
