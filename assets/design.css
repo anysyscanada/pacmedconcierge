@@ -9,7 +9,7 @@ html:lang(zh){--display:Georgia,"Songti SC","SimSun",serif}
 .brand-sub{font-weight:400;letter-spacing:.045em}
 .lang-select{background:none;border:0;padding:0}
 .lang-select-header{position:relative;background:transparent!important}
-.lang-current{list-style:none;cursor:pointer;padding:9px 14px;border:1px solid var(--line);border-radius:999px;color:var(--navy);white-space:nowrap}
+.lang-current{list-style:none;cursor:pointer;padding:9px 14px;border:1px solid var(--line);border-radius:999px;color:var(--navy);white-space:nowrap;font-size:15.5px;font-weight:700}
 .lang-current::-webkit-details-marker{display:none}
 .lang-current:after{content:"⌄";margin-left:8px;font-size:14px}
 .lang-select-header .lang-options{position:absolute;right:0;top:calc(100% + 8px);display:grid;min-width:140px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 30px rgba(9,33,49,.14);z-index:60}
