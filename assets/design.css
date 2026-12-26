@@ -12,7 +12,7 @@ html:lang(zh){--display:Georgia,"Songti SC","SimSun",serif}
 .lang-select a.lang-btn:is([aria-current],:hover){text-decoration:underline;text-decoration-color:#a37e48;text-underline-offset:6px}
 .news-banner{background:#efece4;color:var(--navy)}
 .news-banner-text{font-style:normal}
-main .hero{display:grid;max-width:none;grid-template-columns:49% 51%;padding:0;gap:0;background:var(--navy-dark)}
+main .hero{display:grid;max-width:none;grid-template-columns:49% 51%;height:clamp(640px,52vw,1010px);padding:0;gap:0;background:var(--navy-dark)}
 .hero .hero-media{order:2;position:relative;min-height:0;height:auto;border-radius:0}
 .hero-media img{position:absolute;inset:0;object-position:54% center}
 .hero .hero-inner{order:1;max-width:none;margin:0;padding:clamp(54px,6vw,110px) 4vw clamp(54px,6vw,110px) max(5vw,calc(50vw - 588px))}
@@ -37,7 +37,7 @@ html:not(:lang(en)) .why-item h3,html:not(:lang(en)) .service-body h3,html:not(:
 .why-num:before{content:"0"}
 .service-card{border:none}
 @media(max-width:900px){
- main .hero{grid-template-columns:100%}
+ main .hero{grid-template-columns:100%;height:auto}
  .hero .hero-media{order:0;height:clamp(208px,51vw,390px)}
  .hero .hero-inner{padding:38px 6vw;min-height:360px;display:flex;align-items:center}
  #heroText{font-size:16px;margin-bottom:24px}
