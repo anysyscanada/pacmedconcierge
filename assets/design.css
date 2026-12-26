@@ -82,7 +82,12 @@ html:lang(ja) #heroTitle{white-space:pre-line;line-height:1.25}
   .header-inner .lang-select-header{order:3;margin-left:18px}
 }
 @media(min-width:601px) and (max-width:1099px){
-  html,body{overflow-x:hidden}
+  html,body{overflow-x:hidden;max-width:100%;}
+  .site-header{width:100%;}
+  .header-inner{width:100%;max-width:100%;}
+  .main-nav{display:none!important;}
+  .main-nav.open{display:block!important;max-width:100vw;overflow:hidden;}
+  .nav-toggle{display:inline-flex!important;}
   .hero{display:block!important;max-width:none!important;margin:0!important;padding:0!important}
   .hero-media{height:420px!important;border-radius:0!important}
   .hero-inner{padding:0 20px 8px!important}
