@@ -1,0 +1,121 @@
+:root{
+ --navy:#102e40;--navy-dark:#092131;--teal:#356863;--teal-dark:#245450;
+ --teal-light:#edece4;--teal-mist:#f7f6f1;--line:#dbded9;--muted:#475966;
+ --radius:3px;--gold:#bd9960;--display:Georgia,"Times New Roman","Hiragino Mincho ProN","Songti SC",serif
+}
+html:lang(zh){--display:Georgia,"Songti SC","SimSun",serif}
+.site-header{box-shadow:none;border-bottom:1px solid var(--line)}
+.brand-name{font:normal 21px/1.2 Georgia,serif}
+.brand-sub{font-weight:400;letter-spacing:.045em}
+.lang-select{background:none;border:0;padding:0}
+.lang-select-header{position:relative;background:transparent!important}
+.lang-current{list-style:none;cursor:pointer;padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:var(--navy);white-space:nowrap;font-size:14px;font-weight:700;flex:none;width:max-content;min-width:58px}
+.lang-current::-webkit-details-marker{display:none}
+.lang-current:before,.lang-select-header .lang-options .lang-btn:before{content:"Aあ";display:inline-flex;align-items:center;justify-content:center;width:24px;height:22px;margin-right:7px;border:1px solid currentColor;border-radius:1px;font-size:11px;font-weight:400;line-height:1;letter-spacing:-.08em}
+.lang-current:after{content:"⌄";margin-left:8px;font-size:14px}
+.lang-select-header .lang-options{position:absolute;right:0;top:calc(100% + 8px);display:grid;min-width:140px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 30px rgba(9,33,49,.14);z-index:60}
+.lang-select-header .lang-options .lang-btn{justify-content:flex-start;padding:9px 12px;border-radius:5px}
+.main-nav .lang-select-menu{display:none!important}
+.lang-select a.lang-btn,.lang-select a.lang-btn.active{border-radius:0;background:none;color:var(--navy);font-weight:400}
+.lang-select a.lang-btn:is([aria-current],:hover){text-decoration:underline;text-decoration-color:#a37e48;text-underline-offset:6px}
+.news-banner{background:#efece4;color:var(--navy)}
+.news-banner-text{font-style:normal}
+main .hero{display:grid;max-width:none;grid-template-columns:49% 51%;padding:0;gap:0;background:var(--navy-dark)}
+.hero .hero-media{order:2;position:relative;min-height:0;height:auto;border-radius:0}
+.hero-media img{position:absolute;inset:0;object-position:54% center}
+.hero .hero-inner{order:1;max-width:none;margin:0;padding:clamp(54px,6vw,110px) 4vw clamp(54px,6vw,110px) max(5vw,calc(50vw - 588px))}
+.hero .hero-card{margin:0;padding:0;background:none;border:none;box-shadow:none;max-width:610px}
+#heroTagline{color:#e0c390;font-size:12px;line-height:1.6;font-weight:700;margin-bottom:22px}
+#heroTagline:before{background:currentColor;height:1px;width:38px}
+#heroTitle,.section-head h2,.why-item h3,.service-body h3,.step-body h3{font-family:var(--display);font-weight:400;text-wrap:balance}
+#heroTitle{letter-spacing:-.035em;color:#fffcf4;margin-bottom:24px}
+html:not(:lang(en)) #heroTitle{letter-spacing:.02em;line-height:1.45;line-break:strict}
+#heroText{color:#dde6e9;font-size:17px;line-height:1.75;margin-bottom:32px}
+.btn{border-radius:2px;box-shadow:none;font-weight:700}
+#heroBtn{display:inline-flex;align-items:center;gap:28px;background:#e3c798;color:var(--navy-dark);padding:14px 24px;width:auto}
+#heroBtn:after{content:"→";font:22px Georgia}
+#heroBtn:hover{background:#f2dfbd}
+.section-head .rule{background:var(--gold);height:1px;width:68px}
+.why-item{border:0;border-top:1px solid var(--line);padding:24px 0;border-radius:0}
+.why-item h3,.service-body h3,.step-body h3{font-size:24px;line-height:1.35}
+.why-num{background:none;color:#886633;font:italic 22px Georgia}
+.why-num:before{content:"0"}
+.service-card{border:none}
+@media(max-width:900px){
+ main .hero{grid-template-columns:100%}
+ .hero .hero-media{order:0;height:clamp(208px,51vw,390px)}
+ .hero .hero-inner{padding:38px 6vw 46px}
+ #heroText{font-size:16px;margin-bottom:24px}
+ #heroTagline{flex-direction:row;align-items:center;font-size:11px;margin-bottom:16px}
+ .brand-name{font-size:clamp(15px,4.7vw,20px)}
+}
+/* Keep the compact header and hero in the same responsive mode. Between
+   tablet and desktop widths the navigation is still compact, so the hero
+   must remain a clean vertical stack instead of mixing desktop columns with
+   the compact header. */
+@media(min-width:901px) and (max-width:1099px){
+ main .hero{grid-template-columns:100%;}
+ .hero .hero-media{order:0;height:clamp(360px,48vw,500px);}
+ .hero .hero-inner{order:1;padding:48px 7vw 56px;}
+ .hero .hero-card{max-width:760px;}
+}
+main #heroTitle,main h2[id]{font:400 clamp(28px,2.7vw,40px)/1.3 var(--display)}
+.whats-new-head .rule{height:1px;background:var(--gold)}
+@media(min-width:860px) and (max-width:1160px){
+ html[lang] .header-inner{gap:6px;padding-inline:14px}
+ html[lang] .main-nav a,html[lang] .lang-select-header .lang-btn{padding-inline:5px;font-size:16px}
+ .brand-name{font-size:17px}
+ .brand img{width:40px}
+ .brand{gap:6px}
+}
+@media(max-width:440px){.header-inner{gap:4px;padding-inline:14px}.brand{gap:7px}.brand img{width:38px}}
+html:lang(ja) #heroTitle{white-space:normal;}
+@media(max-width:600px){
+ #chatBubble{padding:12px;min-height:48px;width:48px;justify-content:center;right:14px;border:1px solid #dfc492}
+ #chatBubbleLabel{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+}
+.cookie-bar{background:var(--navy-dark);border-top:1px solid #b99964;box-shadow:none}
+.cookie-bar-inner{padding-block:8px;gap:6px 12px}
+.cookie-text{font-size:14px;line-height:1.45}
+.cookie-text a{color:#efd5a7}
+.cookie-bar button{border:1px solid #d9bb87;background:transparent;color:#fff;border-radius:2px;font-size:14px;font-weight:700;padding:7px 16px;min-height:44px}
+.cookie-bar button:is(:hover,:focus-visible){background:#e3c798;color:var(--navy-dark)}
+@media(max-width:640px){
+ .cookie-bar-inner{display:grid;grid-template-columns:1fr 1fr;padding:10px 16px max(10px,env(safe-area-inset-bottom))}
+ .cookie-text{grid-column:1/-1;margin:0}
+ .cookie-bar button{width:100%;margin:0}
+}
+
+/* Header alignment: center the desktop navigation and keep the language
+   switcher at the upper right. At intermediate widths the compact menu
+   remains on the right while the language switcher stays on the same row. */
+@media(min-width:1100px){
+ .header-inner{position:relative;}
+ .main-nav{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;}
+ .lang-select-header{order:initial;width:auto;margin-left:auto;}
+}
+@media(min-width:768px) and (max-width:1099px){
+ .header-inner{flex-wrap:nowrap;}
+ .lang-select-header{order:initial;width:auto;margin-left:auto;}
+ .lang-select-header .lang-btn{flex:none;min-height:38px;padding:7px 10px;font-size:13px;}
+}
+
+main #whatsNewHeading{font-size:clamp(22.4px,2.16vw,32px)}
+@media(max-width:767px){.header-inner{position:relative;min-height:64px;padding-right:20px}.lang-select-header{position:absolute;right:72px;top:8px;width:auto;z-index:55}.lang-current{font-size:14px;padding:8px 12px;min-width:58px}.lang-current:after{margin-left:6px;font-size:13px}.nav-toggle{margin-left:auto}}
+@media(max-width:600px){
+ .header-inner{min-height:132px;padding-bottom:70px;align-items:flex-start}
+ .lang-select-header{right:78px;top:76px}
+ .nav-toggle{position:absolute;right:16px;top:76px}
+}
+@media(max-width:1099px){
+ .main-nav.open{left:auto;right:16px;width:min(280px,calc(100vw - 32px));top:calc(100% + 8px);padding:10px 14px 14px;border:1px solid var(--line);border-radius:8px;box-shadow:0 18px 36px rgba(9,33,49,.18);}
+}
+/* Two-tier desktop header inspired by editorial, utility-first navigation:
+   brand and language control above, primary navigation below. */
+@media(min-width:1100px){
+ .header-inner{display:grid;grid-template-columns:1fr auto;row-gap:10px;align-items:center;}
+ .lang-select-header{grid-column:2;grid-row:1;}
+ .main-nav{grid-column:1/-1;grid-row:2;position:relative;left:auto;transform:none;justify-self:stretch;width:100vw;margin-left:calc((100% - 100vw)/2);display:flex;justify-content:center;background:var(--navy-dark);padding:7px 18px;border-radius:0;}
+ .main-nav a{color:#fff;}
+ .main-nav a:hover{color:#e3c798;}
+}
