@@ -73,6 +73,7 @@ html:lang(ja) #heroTitle{white-space:pre-line;line-height:1.25}
   .hero-card{justify-content:flex-start!important}
   .hero-card h1{min-height:112px}
   .hero-card p{min-height:150px}
+  html[lang="en"] .hero-card{padding-top:40px;padding-bottom:40px}
 }
 .cookie-bar{background:var(--navy-dark);border-top:1px solid #b99964;box-shadow:none}
 .cookie-bar-inner{padding-block:8px;gap:6px 12px}
