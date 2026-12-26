@@ -81,6 +81,10 @@ html:lang(ja) #heroTitle{white-space:pre-line;line-height:1.25}
   .header-inner .main-nav{order:2;margin-left:auto}
   .header-inner .lang-select-header{order:3;margin-left:18px}
 }
+@media(min-width:1200px){
+  .hero-media{min-height:0!important;height:auto!important}
+  .hero-media img{height:100%!important}
+}
 @media(min-width:601px) and (max-width:1199px){
   html,body{overflow-x:hidden;max-width:100%;}
   .site-header{width:100%;}
