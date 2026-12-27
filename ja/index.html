@@ -312,6 +312,10 @@
 
   /* About */
   .about-grid{display:grid; grid-template-columns:1fr; gap:32px; align-items:start;}
+  @media(min-width:768px) and (max-width:1099px){
+    .about-grid{grid-template-columns:36% 1fr; gap:28px; align-items:start;}
+    .about-grid figure{aspect-ratio:4/3;}
+  }
   @media(min-width:1100px){ .about-grid{grid-template-columns:1fr 1fr; gap:48px;} }
   .about-grid figure{margin:0; border-radius:var(--radius); overflow:hidden; aspect-ratio:16/11; background:var(--teal-light);}
   .about-grid figure img{width:100%; height:100%; object-fit:cover;}
