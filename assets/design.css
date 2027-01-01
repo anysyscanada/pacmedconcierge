@@ -11,7 +11,7 @@ html:lang(zh){--display:Georgia,"Songti SC","SimSun",serif}
 .lang-select-header{position:relative;background:transparent!important}
 .lang-current{list-style:none;cursor:pointer;padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:var(--navy);white-space:nowrap;font-size:14px;font-weight:700;flex:none;width:max-content;min-width:58px}
 .lang-current::-webkit-details-marker{display:none}
-.lang-current:before,.lang-select-header .lang-options .lang-btn:before{content:"Aあ";display:inline-flex;align-items:center;justify-content:center;width:24px;height:22px;margin-right:7px;border:1px solid currentColor;border-radius:1px;font-size:11px;font-weight:400;line-height:1;letter-spacing:-.08em}
+.lang-current:before,.lang-select-header .lang-options .lang-btn:before{content:"Aあ";display:inline-flex;align-items:center;justify-content:center;width:24px;height:22px;margin-right:7px;border:1px solid currentColor;border-radius:1px;font-size:11px;font-weight:700;line-height:1;letter-spacing:-.08em}
 .lang-current:after{content:"⌄";margin-left:8px;font-size:14px}
 .lang-select-header .lang-options{position:absolute;right:0;top:calc(100% + 8px);display:grid;min-width:140px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 30px rgba(9,33,49,.14);z-index:60}
 .lang-select-header .lang-options .lang-btn{justify-content:flex-start;padding:9px 12px;border-radius:5px}
@@ -131,7 +131,10 @@ main #whatsNewHeading{font-size:clamp(22.4px,2.16vw,32px)}
    brand and language control above, primary navigation below. */
 @media(min-width:1100px){
  .header-inner{display:grid;grid-template-columns:1fr auto;row-gap:10px;align-items:center;}
- .lang-select-header{grid-column:2;grid-row:1;}
+ .lang-select-header{position:absolute;right:16px;bottom:19px;z-index:5;width:44px;height:44px;display:flex;align-items:center;}
+ .lang-current{width:44px;min-width:44px;height:44px;padding:0;border:0;border-radius:0;font-size:0;display:flex;align-items:center;justify-content:center;background:transparent;color:#fff}
+ .lang-current:before{width:26px;height:24px;margin:0;font-size:11px;border-color:#fff}
+ .lang-current:after{display:none}
  .main-nav{grid-column:1/-1;grid-row:2;position:relative;left:auto;transform:none;justify-self:stretch;width:100vw;margin-left:calc((100% - 100vw)/2);display:flex;justify-content:center;background:var(--navy-dark);padding:7px 18px;border-radius:0;}
  .main-nav a{color:#fff;}
  .main-nav a:hover{color:#e3c798;}
