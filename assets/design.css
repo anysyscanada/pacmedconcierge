@@ -114,6 +114,17 @@ main #whatsNewHeading{font-size:clamp(22.4px,2.16vw,32px)}
  .nav-toggle{position:absolute;right:16px;top:76px}
 }
 @media(max-width:1099px){
+ .header-inner{position:relative;min-height:132px;padding-bottom:70px}
+ .header-inner:after{content:"";position:absolute;left:50%;bottom:0;width:100vw;height:52px;transform:translateX(-50%);background:var(--navy-dark);z-index:0}
+ .brand,.lang-select-header,.nav-toggle{z-index:1}
+ .lang-select-header{position:absolute;right:72px;top:86px;width:44px;z-index:55}
+ .lang-current{width:44px;min-width:44px;height:44px;padding:0;border:0;border-radius:0;font-size:0;display:flex;align-items:center;justify-content:center;background:transparent;color:#fff}
+ .lang-current:before{width:26px;height:24px;margin:0;font-size:11px;border-color:#fff}
+ .lang-current:after{display:none}
+ .nav-toggle{position:absolute;right:16px;top:86px;margin:0;width:44px;height:44px;min-height:44px;border:0;background:transparent;color:#fff;box-shadow:none}
+ .nav-toggle svg{stroke:#fff!important}
+}
+@media(max-width:1099px){
  .main-nav.open{left:auto;right:16px;width:min(280px,calc(100vw - 32px));top:calc(100% + 8px);padding:10px 14px 14px;border:1px solid var(--line);border-radius:8px;box-shadow:0 18px 36px rgba(9,33,49,.18);}
 }
 /* Two-tier desktop header inspired by editorial, utility-first navigation:
