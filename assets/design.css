@@ -124,8 +124,9 @@ main #whatsNewHeading{font-size:clamp(22.4px,2.16vw,32px)}
  .nav-toggle{position:absolute;right:16px;top:86px;margin:0;width:44px;height:44px;min-height:44px;border:0;background:transparent;color:#fff;box-shadow:none}
  .nav-toggle svg{stroke:#fff!important}
 }
-@media(min-width:768px) and (max-width:1099px){
+@media(min-width:600px) and (max-width:1099px){
  .nav-toggle{display:none}
+ .lang-select-header{right:16px}
  .main-nav{display:flex;position:absolute;left:0;right:0;bottom:0;z-index:2;justify-content:center;align-items:center;gap:2px;background:transparent;padding:0;box-shadow:none;border:0;white-space:nowrap}
  .main-nav a{display:inline-block;color:#fff;border:0;padding:8px 10px;min-height:0;font-size:15px}
  .main-nav a:hover{color:#e3c798}
