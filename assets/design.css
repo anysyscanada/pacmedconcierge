@@ -100,7 +100,7 @@ html:lang(zh) main #heroTitle{white-space:pre-line;word-break:keep-all;letter-sp
  .main-nav{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;}
  .lang-select-header{order:initial;width:auto;margin-left:auto;}
 }
-@media(min-width:768px) and (max-width:1099px){
+@media(min-width:600px) and (max-width:1099px){
  .header-inner{flex-wrap:nowrap;}
  .lang-select-header{order:initial;width:auto;margin-left:auto;}
  .lang-select-header .lang-btn{flex:none;min-height:38px;padding:7px 10px;font-size:13px;}
