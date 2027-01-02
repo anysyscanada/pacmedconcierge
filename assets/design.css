@@ -80,6 +80,10 @@ html:lang(zh) main #heroTitle{white-space:pre-line;word-break:keep-all;letter-sp
  #chatBubble{padding:12px;min-height:48px;width:48px;justify-content:center;right:14px;border:1px solid #dfc492}
  #chatBubbleLabel{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 }
+@media (min-width:601px) and (max-width:1099px){
+ #chatBubble{padding:12px;min-height:48px;width:48px;justify-content:center;right:16px}
+ #chatBubbleLabel{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+}
 .cookie-bar{background:var(--navy-dark);border-top:1px solid #b99964;box-shadow:none}
 .cookie-bar-inner{padding-block:8px;gap:6px 12px}
 .cookie-text{font-size:14px;line-height:1.45}
